@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+.tox/
+.nox/
+.coverage
+coverage.xml
+htmlcov/
+
+# Environment (never commit secrets)
+.env
+.env.*
+!.env.example
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+.turbo/
+.vercel/
+*.tsbuildinfo
+
+# Runtime / local data (logs, uploads, cost tracking)
+*.jsonl
+data/uploads/*
+!data/uploads/.gitkeep
+
+# Docker / local volumes (if bind-mounted into repo)
+postgres_data/
+
+# IDE / OS / Cursor (local)
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+.cursor/
+
+# Local agent instructions (not published)
+AGENTS.md
+
+# Logs
+*.log
+logs/
